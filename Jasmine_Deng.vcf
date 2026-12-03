@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Deng;Jasmine;;;
+FN:Jasmine Deng
+ORG:JPC
+TITLE:Account Manager
+TEL;TYPE=WORK,VOICE:+14085269363,122
+TEL;TYPE=CELL:+14082148029
+EMAIL;TYPE=WORK:jasminedeng@jpc-pt.com
+URL:https://www.jpcco.com
+END:VCARD

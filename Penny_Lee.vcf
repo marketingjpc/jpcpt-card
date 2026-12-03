@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Lee;Penny;;;
+FN:Penny Lee
+ORG:JPC
+TITLE:Account Manager
+TEL;TYPE=WORK,VOICE:+14085269363
+TEL;TYPE=CELL:+14153125369
+EMAIL;TYPE=WORK:penny_lee@jpcco.com
+URL:https://www.jpcco.com
+END:VCARD
