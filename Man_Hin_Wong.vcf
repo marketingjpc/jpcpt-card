@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Wong;Man Hin;;;
+FN:Man Hin Wong (Lemon)
+NICKNAME:Lemon
+ORG:JPC connectivity
+TITLE:Field Application Engineering Director
+TEL;TYPE=WORK,VOICE:+14085269363,111
+TEL;TYPE=CELL,VOICE:+14082147491
+EMAIL;TYPE=WORK,INTERNET:lemon_wong@jpcco.com
+URL:https://www.jpcco.com
+END:VCARD
