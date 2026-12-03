@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Fang;Owen;;;
+FN:Owen Fang
+ORG:JPCPT
+TITLE:Sales Engineer
+EMAIL;TYPE=WORK:owenfang@jpc-pt.com
+TEL;TYPE=WORK,VOICE:408-526-9363 ext. 202
+TEL;TYPE=CELL,VOICE:408-389-1877
+URL:https://www.jpcco.com
+END:VCARD

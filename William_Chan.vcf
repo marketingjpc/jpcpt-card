@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Chan;William;;;
+FN:William Chan
+ORG:JPCPT
+TITLE:Field Sales Engineer
+EMAIL;TYPE=WORK:williamchan@jpc-pt.com
+TEL;TYPE=WORK,VOICE:408-526-9363 ext. 205
+TEL;TYPE=CELL,VOICE:408-550-6722
+URL:https://www.jpcco.com
+END:VCARD

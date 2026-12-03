@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Wong;Leon;;;
+FN:Leon Wong
+ORG:JPCPT
+TITLE:Account Manager
+EMAIL;TYPE=WORK:leonwong@jpc-pt.com
+TEL;TYPE=WORK,VOICE:408-526-9363 ext. 204
+TEL;TYPE=CELL,VOICE:408-645-7105
+URL:https://www.jpcco.com
+END:VCARD

@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Alvarez;Alejandra;;;
+FN:Alejandra Alvarez
+ORG:JPCPT
+TITLE:Sales Operations Specialist
+EMAIL;TYPE=WORK:alejandraalvarez@jpc-pt.com
+TEL;TYPE=WORK,VOICE:408-526-9363 ext. 134
+TEL;TYPE=CELL,VOICE:408-421-4295
+URL:https://www.jpcco.com
+END:VCARD
